@@ -1,7 +1,7 @@
 class AppConfig {
   // ضع هنا بيانات مشروع Supabase الخاص بك (Settings > API)
-  static const supabaseUrl = 'https://YOUR-PROJECT.supabase.co';
-  static const supabaseAnonKey = 'YOUR-ANON-KEY';
+  static const supabaseUrl = 'https://tvyfkawmbwlwxpfsnmmm.supabase.co';
+  static const supabaseAnonKey = 'sb_publishable_jSK9g240ggWuQOEZ_powpw_Jc3Py7Ey';
 
   static const appName = 'سقياك لدارك';
   static const currency = 'ريال';
